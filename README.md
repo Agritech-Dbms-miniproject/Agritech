@@ -67,7 +67,7 @@ User → Next.js Frontend → Flask REST API → MySQL / PostgreSQL → API Resp
 
 | Name | USN | Contribution |
 |---|---|---|
-| Navya R | PES2UG24CS346 | Frontend Development |
+| Navya R | PES2UG24CS308 | Frontend Development |
 | Pavithra G C | PES2UG24CS346 | Backend Development |
 
 ### Team Collaboration
